@@ -198,6 +198,10 @@ The cash files bill each customer once a month, not per contract, so the first m
 
 [`client docs/`](client%20docs/) holds consulting materials built from the sample run, each as a PDF: an executive memo to the CFO, a controls and risk memo, a board presentation, a two-page commission dashboard, a client pitch deck with a 4-week pilot, and an overview and instructions guide. The decks are also editable PowerPoint.
 
+## Media
+
+[`media/Sales Commission Overview Video.mp4`](media/Sales%20Commission%20Overview%20Video.mp4) is a 30-second, 1080p overview of the five stages on the sample run: tie-out, recalculation under the plan, exception and clawback review, the payroll check and the audit memo. The score is original and was synthesized in code.
+
 ---
 
 ## Repo layout
@@ -221,6 +225,7 @@ commission_audit/                    the Python package
 data/                                synthetic inputs and the answer keys
 examples/sample-run/                 saved Claude calls, the approval, and a full run for Oct 31, 2026
 client docs/                         memos, board presentation, dashboard, pitch deck and guide, as PDFs
+media/                               Sales Commission Overview Video.mp4, a 30-second overview
 tools/                               the scripts that built the sample data and answer keys
 tests/                               unittest tests, one file per build stage
 ```
