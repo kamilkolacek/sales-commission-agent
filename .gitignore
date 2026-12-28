@@ -1,0 +1,5 @@
+output/
+__pycache__/
+*.pyc
+data/approved_exceptions.csv
+data/approval_log.csv

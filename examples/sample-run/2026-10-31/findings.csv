@@ -1,0 +1,62 @@
+run_date,status,rep_id,rep_name,deal_id,customer,line_type,paid,recomputed,difference,flag,plan_rules
+2026-07-15,paid,R-01,Priya Shah,D-204,Brightline Ad Agency,BOOKING_50,15000.00,15000.00,0.00,OK,
+2026-07-15,paid,R-01,Priya Shah,D-205,Sterling Cruise Lines,BOOKING_50,4800.00,4800.00,0.00,OK,
+2026-07-15,paid,R-02,Marcus Lee,D-201,Horizon Sports Network,BOOKING_50,16500.00,16500.00,0.00,OK,
+2026-07-15,paid,R-02,Marcus Lee,D-203,Quantum Telecom,BOOKING_50,20000.00,20000.00,0.00,OK,
+2026-07-15,paid,R-03,Dana Ortiz,D-206,Evergreen Transit Ads,BOOKING_50,2400.00,2400.00,0.00,OK,
+2026-07-15,paid,R-04,Tom Becker,D-202,Polaris Fitness Studios,BOOKING_50,1440.00,1440.00,0.00,OK,
+2026-07-15,paid,R-04,Tom Becker,D-207,Golden Gate Podcasts,BOOKING_50,480.00,480.00,0.00,OK,
+2026-08-15,paid,R-01,Priya Shah,D-301,Brightline Ad Agency,BOOKING_50,9600.00,9600.00,0.00,OK,
+2026-08-15,paid,R-02,Marcus Lee,D-302,Summit Airlines Inflight,BOOKING_50,4800.00,4080.00,720.00,OVERPAID,"base is list ACV 120,000; plan 2.1 pays at the contract price 102,000"
+2026-08-15,paid,R-02,Marcus Lee,D-323,Quantum Telecom,BOOKING_50,7200.00,7200.00,0.00,OK,
+2026-08-15,paid,R-02,Marcus Lee,D-324,Vantage Car Rentals,BOOKING_50,2400.00,2400.00,0.00,OK,
+2026-08-15,paid,R-03,Dana Ortiz,D-206,Evergreen Transit Ads,COLLECTION_50,2400.00,2400.00,0.00,OK,
+2026-08-15,paid,R-03,Dana Ortiz,D-305,Cedar Valley Cable,BOOKING_50,3840.00,3840.00,0.00,OK,
+2026-08-15,paid,R-04,Tom Becker,D-207,Golden Gate Podcasts,COLLECTION_50,480.00,480.00,0.00,OK,
+2026-08-15,paid,R-04,Tom Becker,D-307,Orchid Wellness Apps,BOOKING_50,432.00,432.00,0.00,OK,
+2026-08-15,paid,R-04,Tom Becker,D-313,Ironwood Gyms,BOOKING_50,480.00,480.00,0.00,OK,
+2026-08-15,paid,R-04,Tom Becker,D-317,Mesa Fitness Collective,BOOKING_50,1500.00,1500.00,0.00,OK,
+2026-09-15,paid,R-01,Priya Shah,D-204,Brightline Ad Agency,COLLECTION_50,15000.00,15000.00,0.00,OK,
+2026-09-15,paid,R-01,Priya Shah,D-205,Sterling Cruise Lines,COLLECTION_50,4800.00,4800.00,0.00,OK,
+2026-09-15,paid,R-01,Priya Shah,D-311,Blue Fjord Distribution,BOOKING_50,4320.00,3600.00,720.00,OVERPAID,CRM split totals 120% with no approved form; divided equally (plan 4.3)
+2026-09-15,paid,R-02,Marcus Lee,D-203,Quantum Telecom,COLLECTION_50,20000.00,20000.00,0.00,OK,
+2026-09-15,paid,R-02,Marcus Lee,D-302,Summit Airlines Inflight,COLLECTION_50,4800.00,0.00,4800.00,OVERPAID,"base is list ACV 120,000; plan 2.1 pays at the contract price 102,000; collection half paid before first invoice INV-1006-202607 was paid (plan 8.3)"
+2026-09-15,paid,R-02,Marcus Lee,D-303,Harbor Hotels Group,BOOKING_50,1200.00,1200.00,0.00,OK,
+2026-09-15,paid,R-02,Marcus Lee,D-311,Blue Fjord Distribution,BOOKING_50,4320.00,3600.00,720.00,OVERPAID,CRM split totals 120% with no approved form; divided equally (plan 4.3)
+2026-09-15,paid,R-02,Marcus Lee,D-315,Horizon Sports Podcasts LLC,BOOKING_50,6000.00,4800.00,1200.00,OVERPAID,Horizon Sports Podcasts LLC has parent C-1018 (Horizon Sports Network); an affiliate's deal is an expansion (plan 2.3)
+2026-09-15,paid,R-03,Dana Ortiz,D-306,Atlas Education Network,BOOKING_50,2400.00,1200.00,1200.00,OVERPAID,33% off list with no Deal Desk ticket; rate halves to 4% (plan 3.4)
+2026-09-15,paid,R-03,Dana Ortiz,D-308,Lakeside Cinemas,BOOKING_50,0.00,1920.00,-1920.00,CREDIT_MISMATCH,"credited to Alex Moreno in the CRM; account owner is Dana Ortiz, no approved reassignment (plan 4.2)"
+2026-09-15,paid,R-03,Dana Ortiz,D-319,Pinecrest Senior Living,BOOKING_50,450.00,0.00,450.00,OVERPAID,"signed 124 days before its 2027-01-01 start; books at the start date (plan 5.2); due in the 2027-02-15 run, after this audit window"
+2026-09-15,paid,R-04,Tom Becker,D-317,Mesa Fitness Collective,COLLECTION_50,1500.00,1500.00,0.00,OK,
+2026-09-15,paid,R-04,Tom Becker,D-320,Redwood Sports Bars,BOOKING_50,720.00,720.00,0.00,OK,
+2026-09-15,paid,R-05,Alex Moreno,D-308,Lakeside Cinemas,BOOKING_50,1920.00,0.00,1920.00,CREDIT_MISMATCH,"credited to Alex Moreno in the CRM; account owner is Dana Ortiz, no approved reassignment (plan 4.2)"
+2026-09-15,paid,R-05,Alex Moreno,D-314,Harborview Stadium Group,BOOKING_50,4500.00,4500.00,0.00,OK,
+2026-10-15,paid,R-01,Priya Shah,,,ACCELERATOR,2160.00,0.00,2160.00,ACCELERATOR_CHANGE,"quota credit 540,000 of 600,000 quota = 90% for the quarter to 2026-09-30; renewals earn no quota credit (plan 4.1); accelerators start above 100% (plan 7.3)"
+2026-10-15,paid,R-01,Priya Shah,D-301,Brightline Ad Agency,COLLECTION_50,9600.00,9600.00,0.00,OK,
+2026-10-15,paid,R-01,Priya Shah,D-304,Northwind Media Partners,BOOKING_50,12000.00,6000.00,6000.00,OVERPAID,"base is TCV 300,000; plan 2.1 pays on first-year ACV 150,000"
+2026-10-15,paid,R-01,Priya Shah,D-312,Sterling Cruise Lines,BOOKING_50,2400.00,2400.00,0.00,OK,
+2026-10-15,paid,R-02,Marcus Lee,,,ACCELERATOR,4200.00,0.00,4200.00,ACCELERATOR_CHANGE,"quota credit 552,000 of 600,000 quota = 92% for the quarter to 2026-09-30; renewals earn no quota credit (plan 4.1); accelerators start above 100% (plan 7.3)"
+2026-10-15,paid,R-02,Marcus Lee,D-309,Vantage Car Rentals,BOOKING_50,2880.00,0.00,2880.00,TIMING,CRM close date 2026-09-30; countersigned 2026-10-02 (plan 2.5); paid in the 2026-10-15 run; due in the 2026-11-15 run
+2026-10-15,paid,R-02,Marcus Lee,D-315,Horizon Sports Podcasts LLC,COLLECTION_50,6000.00,4800.00,1200.00,OVERPAID,Horizon Sports Podcasts LLC has parent C-1018 (Horizon Sports Network); an affiliate's deal is an expansion (plan 2.3)
+2026-10-15,paid,R-02,Marcus Lee,D-315,Horizon Sports Podcasts LLC,SPIF,1500.00,0.00,1500.00,OVERPAID,"no approved SPIF claim (plan 6.2); fails plan 6.1: it is an expansion, not a new logo"
+2026-10-15,paid,R-02,Marcus Lee,D-324,Vantage Car Rentals,COLLECTION_50,2400.00,2400.00,0.00,OK,
+2026-10-15,paid,R-03,Dana Ortiz,,,ACCELERATOR,920.00,0.00,920.00,ACCELERATOR_CHANGE,"quota credit 259,000 of 300,000 quota = 86% for the quarter to 2026-09-30; renewals earn no quota credit (plan 4.1); accelerators start above 100% (plan 7.3)"
+2026-10-15,paid,R-03,Dana Ortiz,D-310,Evergreen Transit Ads,BOOKING_50,900.00,900.00,0.00,OK,
+2026-10-15,paid,R-03,Dana Ortiz,D-316,Tidewater Hotels,BOOKING_50,2750.00,2750.00,0.00,OK,
+2026-10-15,paid,R-03,Dana Ortiz,D-316,Tidewater Hotels,SPIF,1500.00,1500.00,0.00,OK,
+2026-10-15,paid,R-04,Tom Becker,D-317,Mesa Fitness Collective,SPIF,1500.00,0.00,1500.00,OVERPAID,"claim EX-08 rejected (plan 6.2); fails plan 6.1: ACV 30,000 is under the 50,000 minimum"
+2026-10-15,paid,R-04,Tom Becker,D-321,Golden Gate Podcasts,BOOKING_50,280.00,280.00,0.00,OK,
+2026-10-15,paid,R-04,Tom Becker,D-322,Meridian Retail Displays,BOOKING_50,600.00,600.00,0.00,OK,
+2026-10-15,paid,R-05,Alex Moreno,,,ACCELERATOR,0.00,480.00,-480.00,ACCELERATOR_CHANGE,"quota credit 174,000 of 150,000 quota = 116% for the quarter to 2026-09-30, first full quarter, ramp quota 50% (plan 7.2); renewals earn no quota credit (plan 4.1); accelerators start above 100% (plan 7.3)"
+2026-10-15,paid,R-05,Alex Moreno,D-314,Harborview Stadium Group,SPIF,1500.00,1500.00,0.00,OK,
+2026-10-15,paid,R-05,Alex Moreno,D-318,Alder Creek Schools,BOOKING_50,4200.00,4200.00,0.00,OK,
+2026-11-15,draft,R-01,Priya Shah,D-311,Blue Fjord Distribution,COLLECTION_50,4320.00,3600.00,720.00,OVERPAID,CRM split totals 120% with no approved form; divided equally (plan 4.3)
+2026-11-15,draft,R-02,Marcus Lee,D-201,Horizon Sports Network,CLAWBACK,0.00,-16500.00,16500.00,MISSING_CLAWBACK,INV-1018-202606 107 days past due at 2026-10-31 (plan 9.1); the draft has no clawback
+2026-11-15,draft,R-02,Marcus Lee,D-309,Vantage Car Rentals,BOOKING_50,0.00,2880.00,-2880.00,TIMING,CRM close date 2026-09-30; countersigned 2026-10-02 (plan 2.5); paid in the 2026-10-15 run; due in the 2026-11-15 run
+2026-11-15,draft,R-02,Marcus Lee,D-311,Blue Fjord Distribution,COLLECTION_50,4320.00,3600.00,720.00,OVERPAID,CRM split totals 120% with no approved form; divided equally (plan 4.3)
+2026-11-15,draft,R-02,Marcus Lee,D-323,Quantum Telecom,COLLECTION_50,7200.00,7200.00,0.00,OK,
+2026-11-15,draft,R-03,Dana Ortiz,D-308,Lakeside Cinemas,COLLECTION_50,0.00,1920.00,-1920.00,CREDIT_MISMATCH,"credited to Alex Moreno in the CRM; account owner is Dana Ortiz, no approved reassignment (plan 4.2)"
+2026-11-15,draft,R-04,Tom Becker,D-202,Polaris Fitness Studios,CLAWBACK,0.00,-1440.00,1440.00,MISSING_CLAWBACK,INV-1005-202606 108 days past due at 2026-10-31 (plan 9.1); the draft has no clawback
+2026-11-15,draft,R-04,Tom Becker,D-307,Orchid Wellness Apps,CLAWBACK,0.00,-432.00,432.00,MISSING_CLAWBACK,INV-1013-202607 91 days past due at 2026-10-31 (plan 9.1); the draft has no clawback
+2026-11-15,draft,R-05,Alex Moreno,D-308,Lakeside Cinemas,COLLECTION_50,1920.00,0.00,1920.00,CREDIT_MISMATCH,"credited to Alex Moreno in the CRM; account owner is Dana Ortiz, no approved reassignment (plan 4.2)"
+2026-11-15,draft,R-05,Alex Moreno,D-314,Harborview Stadium Group,COLLECTION_50,4500.00,4500.00,0.00,OK,

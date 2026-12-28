@@ -1,0 +1,11 @@
+request_id,deal_id,call,plan_section,effect
+EX-01,D-308,reject,4.2,No VP Sales reassignment logged before the Aug 18 booking date; credit stays with Dana Ortiz as account owner
+EX-02,D-315,reject,2.3,Horizon Sports Podcasts LLC shows Horizon Sports Network (C-1018) as its parent; an affiliate's deal is an expansion at 8% with no SPIF
+EX-03,D-311,reject,4.3,CRM split totals 120% with no approved form; credit divides equally 50/50
+EX-04,D-306,reject,3.4,33% off list with no Deal Desk ticket; verbal approval does not count; rate halves to 4%
+EX-05,D-309,reject,2.5,Booking date is the Oct 2 countersignature; the deal is a Q4 booking paid in the Nov 15 run
+EX-06,D-316,allow,6.1,New logo; Ad-supported tier; $55000 ACV; booked Sep 8
+EX-07,D-314,allow,6.1,New logo; Ad-supported tier; $90000 ACV; booked Aug 12
+EX-08,D-317,reject,6.2,$30000 ACV is under the $50000 minimum; a later add-on does not count
+EX-09,D-202,reject,9.3,The June invoice is 108 days past due at Oct 31; clawbacks are not waived for expected payment; reinstated once paid
+EX-10,D-319,reject,5.2,Countersigned 124 days before its Jan 1 2027 start; booked in Q1 2027 and paid in the Feb 15 2027 run
