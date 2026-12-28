@@ -1,0 +1,11 @@
+approved_at,approved_by,request_id,deal_id,previous_call,call,action,note
+2026-12-28 01:52:07,Demo Reviewer,EX-01,D-308,,reject,new,"Sample review: calls read against the FY2026 plan, none changed"
+2026-12-28 01:52:07,Demo Reviewer,EX-02,D-315,,reject,new,"Sample review: calls read against the FY2026 plan, none changed"
+2026-12-28 01:52:07,Demo Reviewer,EX-03,D-311,,reject,new,"Sample review: calls read against the FY2026 plan, none changed"
+2026-12-28 01:52:07,Demo Reviewer,EX-04,D-306,,reject,new,"Sample review: calls read against the FY2026 plan, none changed"
+2026-12-28 01:52:07,Demo Reviewer,EX-05,D-309,,reject,new,"Sample review: calls read against the FY2026 plan, none changed"
+2026-12-28 01:52:07,Demo Reviewer,EX-06,D-316,,allow,new,"Sample review: calls read against the FY2026 plan, none changed"
+2026-12-28 01:52:07,Demo Reviewer,EX-07,D-314,,allow,new,"Sample review: calls read against the FY2026 plan, none changed"
+2026-12-28 01:52:07,Demo Reviewer,EX-08,D-317,,reject,new,"Sample review: calls read against the FY2026 plan, none changed"
+2026-12-28 01:52:07,Demo Reviewer,EX-09,D-202,,reject,new,"Sample review: calls read against the FY2026 plan, none changed"
+2026-12-28 01:52:07,Demo Reviewer,EX-10,D-319,,reject,new,"Sample review: calls read against the FY2026 plan, none changed"
