@@ -1,0 +1,21 @@
+term,value,plan_section
+rate_new_logo,0.10,3.1
+rate_expansion,0.08,3.2
+rate_renewal,0.02,3.3
+discount_threshold,0.25,3.4
+discount_rate_factor,0.50,3.4
+ramp_quota_factor,0.50,7.2
+accel_band1_floor,1.00,7.3
+accel_band1_extra,0.02,7.3
+accel_band2_floor,1.25,7.3
+accel_band2_extra,0.04,7.3
+early_renewal_days,90,5.2
+spif_amount,1500,6.1
+spif_min_acv,50000,6.1
+spif_product,Ad-supported tier,6.1
+spif_start,2026-07-01,6.1
+spif_end,2026-09-30,6.1
+booking_payout_share,0.50,8.2
+run_day,15,8.1
+clawback_days_past_due,90,9.1
+cancel_clawback_days,90,9.2

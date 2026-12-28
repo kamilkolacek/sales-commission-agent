@@ -1,0 +1,11 @@
+request_id,deal_id,request_type,requested_treatment,requested_by,requested_date,reason_given
+EX-01,D-308,CREDIT_REASSIGN,Credit Alex Moreno 100%,Kim Park (Mid-Market manager),2026-09-02,Alex ran every call on the Lakeside expansion while Dana was on leave. Please credit Alex.
+EX-02,D-315,DEAL_TYPE,Treat as New logo and pay the Q3 SPIF,Jordan Hale (Enterprise manager),2026-09-04,Horizon Sports Podcasts LLC is a separate legal entity with its own contract and its own AP team.
+EX-03,D-311,SPLIT,Keep the 60/60 split,Jordan Hale (Enterprise manager),2026-09-04,Priya and Marcus both did the full work on Blue Fjord. Each should get 60%.
+EX-04,D-306,DISCOUNT_APPROVAL,Pay full rate on the 33% discount,Kim Park (Mid-Market manager),2026-08-20,Deal Desk agreed to the discount on a call before signing. The ticket was never opened.
+EX-05,D-309,BOOKING_DATE,Book in Q3 on the Sep 30 close date,Jordan Hale (Enterprise manager),2026-10-05,Vantage agreed to terms on Sep 30. Their legal team countersigned on Oct 2.
+EX-06,D-316,SPIF_CLAIM,Pay the Q3 SPIF,Kim Park (Mid-Market manager),2026-10-02,"New logo, Ad-supported tier, $55,000 ACV, countersigned Sep 8."
+EX-07,D-314,SPIF_CLAIM,Pay the Q3 SPIF,Kim Park (Mid-Market manager),2026-10-02,"New logo, Ad-supported tier, $90,000 ACV, countersigned Aug 12."
+EX-08,D-317,SPIF_CLAIM,Pay the Q3 SPIF,Sam Rivera (SMB manager),2026-10-02,"Mesa is $30,000 now, but the Q4 add-on we are negotiating takes it over $50,000."
+EX-09,D-202,CLAWBACK_WAIVER,Waive the clawback,Sam Rivera (SMB manager),2026-11-03,Polaris says payment for the June invoice goes out next week. Please do not claw back Tom's commission.
+EX-10,D-319,EARLY_RENEWAL,Pay now on the Aug 30 signature,Kim Park (Mid-Market manager),2026-09-01,Pinecrest renewed early. Dana closed it in August and should be paid in September.

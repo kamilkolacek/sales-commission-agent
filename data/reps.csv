@@ -1,0 +1,6 @@
+rep_id,rep_name,role,hire_date,termination_date,annual_quota_acv,territory
+R-01,Priya Shah,Enterprise AE,2022-03-01,,2400000,Enterprise West
+R-02,Marcus Lee,Enterprise AE,2021-06-14,,2400000,Enterprise East
+R-03,Dana Ortiz,Mid-Market AE,2023-01-09,,1200000,Mid-Market
+R-04,Tom Becker,SMB AE,2024-02-05,,600000,SMB
+R-05,Alex Moreno,Mid-Market AE,2026-07-01,,1200000,Mid-Market

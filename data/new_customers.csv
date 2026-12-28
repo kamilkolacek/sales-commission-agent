@@ -1,0 +1,6 @@
+customer_id,customer_name,segment,credit_limit,payment_terms_days,account_owner,account_owner_email,ar_contact_email,currency,parent_customer_id
+C-1021,Harborview Stadium Group,Mid-Market,100000,30,Alex Moreno,alex.moreno@luminastreaming.example,ap@harborview-stadium-group.example,USD,
+C-1022,Horizon Sports Podcasts LLC,Enterprise,150000,30,Marcus Lee,marcus.lee@luminastreaming.example,ap@horizon-sports-podcasts.example,USD,C-1018
+C-1023,Tidewater Hotels,Mid-Market,60000,30,Dana Ortiz,dana.ortiz@luminastreaming.example,ap@tidewater-hotels.example,USD,
+C-1024,Mesa Fitness Collective,SMB,30000,30,Tom Becker,tom.becker@luminastreaming.example,ap@mesa-fitness-collective.example,USD,
+C-1025,Alder Creek Schools,Mid-Market,90000,30,Alex Moreno,alex.moreno@luminastreaming.example,ap@alder-creek-schools.example,USD,
