@@ -6,6 +6,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 aims to use [Semantic Versioning](https://semver.org/spec/v2.0.0.html). No version has been
 tagged yet; 0.1.0 below is the proposed first release.
 
+## [Unreleased]
+
+### Added
+
+- **Client docs:** `client docs/` with an executive memo, a controls and risk memo, a 9-slide board
+  presentation, a 2-page commission dashboard, an 11-slide client pitch deck with a 4-week pilot, and an
+  overview and instructions guide. PDFs throughout, Markdown copies of the memos and guide, and
+  editable PowerPoint for the decks. Every figure comes from the Oct 31, 2026 sample run.
+
 ## [0.1.0] - 2026-12-28
 
 First working version: recomputes every commission payout line for Lumina Streaming Co.'s five AEs
