@@ -194,6 +194,10 @@ The cash side reuses the four files from the Days Sales Outstanding agent unchan
 
 The cash files bill each customer once a month, not per contract, so the first monthly invoice after a deal's start stands in for the contract's first invoice. `tools/make_sample_data.py` builds the sales-side data and `tools/reference_calc.py` writes the answer keys independently of the agent.
 
+## Client docs
+
+[`client docs/`](client%20docs/) holds consulting materials built from the sample run, each as a PDF: an executive memo to the CFO, a controls and risk memo, a board presentation, a two-page commission dashboard, a client pitch deck with a 4-week pilot, and an overview and instructions guide. The decks are also editable PowerPoint.
+
 ---
 
 ## Repo layout
@@ -216,6 +220,7 @@ commission_audit/                    the Python package
   __main__.py                        command line: python3 -m commission_audit
 data/                                synthetic inputs and the answer keys
 examples/sample-run/                 saved Claude calls, the approval, and a full run for Oct 31, 2026
+client docs/                         memos, board presentation, dashboard, pitch deck and guide, as PDFs
 tools/                               the scripts that built the sample data and answer keys
 tests/                               unittest tests, one file per build stage
 ```
