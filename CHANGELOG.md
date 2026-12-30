@@ -10,6 +10,9 @@ tagged yet; 0.1.0 below is the proposed first release.
 
 ### Added
 
+- **Narrated video:** `media/Sales Commission Agent Step-by-Step Video.mp4`, a 2 minute 19 second
+  step-by-step walkthrough of the Oct 31, 2026 sample run with narration and subtitles, linked from a new
+  "Watch it run" section in the README beside the 30-second overview.
 - **Client docs:** `client docs/` with an executive memo, a controls and risk memo, a 9-slide board
   presentation, a 2-page commission dashboard, an 11-slide client pitch deck with a 4-week pilot, and an
   overview and instructions guide. PDFs throughout, Markdown copies of the memos and guide, and

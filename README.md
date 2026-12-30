@@ -10,6 +10,10 @@ Part of a series of finance agents. All data is synthetic, for the fictional **L
 
 > Python does the math. Claude does the judgment. A person approves every exception call and every recovery. Nothing is sent to payroll, a rep or the CRM.
 
+## Watch it run
+
+[**Sales Commission Agent Step-by-Step Video**](media/Sales%20Commission%20Agent%20Step-by-Step%20Video.mp4): a narrated, 2 minute 19 second walkthrough of one audit run on the sample data, step by step: tie-out, the plan's rules on every deal, Claude's exception calls, quota credit, clawbacks, the payroll check, and the corrections and memo. The screens are mock-ups of the repo's synthetic sample data, and every figure comes from a run of the code. The voice is Kokoro (open source, Apache 2.0). For a 30-second overview, see [Media](#media).
+
 ---
 
 ## The problem
@@ -200,7 +204,8 @@ The cash files bill each customer once a month, not per contract, so the first m
 
 ## Media
 
-[`media/Sales Commission Overview Video.mp4`](media/Sales%20Commission%20Overview%20Video.mp4) is a 30-second, 1080p overview of the five stages on the sample run: tie-out, recalculation under the plan, exception and clawback review, the payroll check and the audit memo. The score is original and was synthesized in code.
+- [`media/Sales Commission Agent Step-by-Step Video.mp4`](media/Sales%20Commission%20Agent%20Step-by-Step%20Video.mp4) is a narrated, 2 minute 19 second, 1080p walkthrough of one audit run in seven steps, with subtitles. The screens are mock-ups of the sample data, the voice is Kokoro (Apache 2.0) and the quiet music bed was synthesized in code.
+- [`media/Sales Commission Overview Video.mp4`](media/Sales%20Commission%20Overview%20Video.mp4) is a 30-second, 1080p overview of the five stages on the sample run: tie-out, recalculation under the plan, exception and clawback review, the payroll check and the audit memo. The score is original and was synthesized in code.
 
 ---
 
@@ -226,6 +231,7 @@ data/                                synthetic inputs and the answer keys
 examples/sample-run/                 saved Claude calls, the approval, and a full run for Oct 31, 2026
 client docs/                         memos, board presentation, dashboard, pitch deck and guide, as PDFs
 media/                               Sales Commission Overview Video.mp4, a 30-second overview
+                                     Sales Commission Agent Step-by-Step Video.mp4, a narrated walkthrough
 tools/                               the scripts that built the sample data and answer keys
 tests/                               unittest tests, one file per build stage
 ```
